@@ -1,4 +1,6 @@
 Caixa Eletrônico – Avaliação 3 de LP1
+Aluno: Kaio César
+Final Matricula: 060
 Projeto desenvolvido em C++ para a Avaliação 3 da disciplina de Linguagem de Programação 1, com o objetivo de simular um caixa eletrônico utilizando Programação Orientada a Objetos.
 
 Arquivos do projeto (8):
