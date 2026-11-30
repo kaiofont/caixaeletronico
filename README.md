@@ -34,6 +34,8 @@ Diagrama de classes:
       sacar()         sacar()
    exibirDados()   exibirDados()
                         |
-                  aplicarJuros()               
+                  aplicarJuros() 
 
-.
+                  
+
+(Ver diagrama de classes no formato de código).
